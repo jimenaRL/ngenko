@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "title": "Ngenko",
+    "description": "Bienvenue chez Ngenko."
+  },
+  "siteName": "Ngenko",
+  "skipLink": "Aller au contenu principal",
+  "navigation": {
+    "label": "Navigation principale",
+    "home": "Accueil",
+    "language": "Langue",
+    "languages": {
+      "es": "Español",
+      "en": "English",
+      "fr": "Français"
+    }
+  },
+  "home": {
+    "title": "Bienvenue chez Ngenko",
+    "description": "Ce site est en construction."
+  },
+  "footer": "Ngenko",
+  "notFound": {
+    "title": "Page introuvable",
+    "description": "Nous n'avons pas trouvé cette page.",
+    "home": "Retour à l'accueil"
+  },
+  "error": {
+    "title": "Une erreur s'est produite",
+    "description": "Veuillez réessayer.",
+    "retry": "Réessayer"
+  }
+}

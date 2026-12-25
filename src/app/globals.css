@@ -1,0 +1,17 @@
+
+@import "tailwindcss";
+
+@theme {
+  --color-*: initial;
+  --color-white-to-grey-1: #ffffff;
+  --color-white-to-grey-2: #dddddd;
+  --color-white-to-grey-3: #cbcbcb;
+  --color-white-to-grey-4: #a6a6a6;
+  --color-white-to-grey-5: #818181;
+  --color-black: #000000;
+}
+
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
