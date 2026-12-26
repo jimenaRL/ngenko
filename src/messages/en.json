@@ -8,6 +8,10 @@
   "navigation": {
     "label": "Main navigation",
     "home": "Home",
+    "videos": "Videos",
+    "school": "The school",
+    "collective": "Sur Territoria",
+    "help": "How to help",
     "language": "Language",
     "languages": {
       "es": "Español",
@@ -16,8 +20,39 @@
     }
   },
   "home": {
-    "title": "Welcome to Ngenko defenders school",
-    "description": "This site is under construction"
+    "title": "Ngenko defenders school",
+    "description": "Discover the school and its initiatives to defend territory and Ngenko knowledge."
+  },
+  "videos": {
+    "title": "Videos",
+    "cards": {
+      "edition1": { "title": "Edition 1", "description": "First activity" },
+      "edition2": { "title": "Edition 2", "description": "Second activity" },
+      "school": { "title": "The school", "description": "Pedagogy and initiatives" },
+      "collective": { "title": "Sur Territoria", "description": "About the collective" }
+    }
+  },
+  "school": {
+    "title": "The school",
+    "description": "Ngenko defenders school develops an educational approach focused on defending territories and sharing knowledge."
+  },
+  "collective": {
+    "title": "Sur Territoria",
+    "description": "An introduction to the Sur Territoria collective and its work with territories."
+  },
+  "help": {
+    "title": "How to help",
+    "description": "Discover ways to support Ngenko defenders school and its activities."
+  },
+  "editions": {
+    "edicion-1": {
+      "title": "Edition 1",
+      "description": "First activity of Ngenko defenders school."
+    },
+    "edicion-2": {
+      "title": "Edition 2",
+      "description": "Second activity of Ngenko defenders school."
+    }
   },
   "footer": "Ngenko",
   "notFound": {

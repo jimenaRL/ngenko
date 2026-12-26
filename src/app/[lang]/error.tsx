@@ -9,13 +9,7 @@ import fr from "@/messages/fr.json";
 
 const messages = { es, en, fr };
 
-export default function ErrorPage({
-  error,
-  retry,
-}: {
-  error: unknown;
-  retry: () => void;
-}) {
+export default function ErrorPage({ error, retry }: { error: unknown; retry: () => void }) {
   const { lang } = useParams();
   const locale = typeof lang === "string" && isLocale(lang) ? lang : defaultLocale;
   const copy = messages[locale].error;

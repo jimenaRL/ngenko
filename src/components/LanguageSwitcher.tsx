@@ -1,5 +1,6 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { localeCookie, locales, type Locale } from "@/lib/locales";
 
 type Props = {
@@ -9,6 +10,8 @@ type Props = {
 };
 
 export default function LanguageSwitcher({ locale, label, languages }: Props) {
+  const router = useRouter();
+
   function changeLanguage(nextLocale: Locale) {
     const secure = window.location.protocol === "https:" ? "; Secure" : "";
     document.cookie = `${localeCookie}=${nextLocale}; Path=/; Max-Age=31536000; SameSite=Lax${secure}`;
@@ -16,7 +19,7 @@ export default function LanguageSwitcher({ locale, label, languages }: Props) {
     const segments = url.pathname.split("/");
     segments[1] = nextLocale;
     url.pathname = segments.join("/");
-    window.location.assign(url.href);
+    router.push(`${url.pathname}${url.search}${url.hash}`);
   }
 
   return (

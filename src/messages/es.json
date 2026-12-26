@@ -8,6 +8,10 @@
   "navigation": {
     "label": "Navegación principal",
     "home": "Inicio",
+    "videos": "Videos",
+    "school": "La escuela",
+    "collective": "Sur Territoria",
+    "help": "Cómo ayudar",
     "language": "Idioma",
     "languages": {
       "es": "Español",
@@ -17,7 +21,38 @@
   },
   "home": {
     "title": "Escuela Defensorxs del Ngenko",
-    "description": "Este sitio está en construcción"
+    "description": "Conocé la escuela y sus propuestas de defensa del territorio y los conocimientos ngenkos."
+  },
+  "videos": {
+    "title": "Videos",
+    "cards": {
+      "edition1": { "title": "Edición 1", "description": "Primera actividad" },
+      "edition2": { "title": "Edición 2", "description": "Segunda actividad" },
+      "school": { "title": "La escuela", "description": "Pedagogía y propuestas" },
+      "collective": { "title": "Sur Territoria", "description": "Presentación del colectivo" }
+    }
+  },
+  "school": {
+    "title": "La escuela",
+    "description": "La Escuela Defensorxs del Ngenko desarrolla una propuesta pedagógica orientada a defender los territorios y compartir conocimientos."
+  },
+  "collective": {
+    "title": "Sur Territoria",
+    "description": "Presentación del colectivo Sur Territoria y su trabajo territorial."
+  },
+  "help": {
+    "title": "Cómo ayudar",
+    "description": "Conocé las formas de apoyar a la Escuela Defensorxs del Ngenko y sus actividades."
+  },
+  "editions": {
+    "edicion-1": {
+      "title": "Edición 1",
+      "description": "Primera actividad de la Escuela Defensorxs del Ngenko."
+    },
+    "edicion-2": {
+      "title": "Edición 2",
+      "description": "Segunda actividad de la Escuela Defensorxs del Ngenko."
+    }
   },
   "footer": "Ngenko",
   "notFound": {

@@ -8,6 +8,10 @@
   "navigation": {
     "label": "Navigation principale",
     "home": "Accueil",
+    "videos": "Vidéos",
+    "school": "L'école",
+    "collective": "Sur Territoria",
+    "help": "Comment aider",
     "language": "Langue",
     "languages": {
       "es": "Español",
@@ -16,8 +20,39 @@
     }
   },
   "home": {
-    "title": "Bienvenue à l'École des défenseurs du Ngenko.",
-    "description": "Ce site est en construction"
+    "title": "L'École des défenseurs du Ngenko",
+    "description": "Découvrez l'école et ses initiatives pour défendre le territoire et les savoirs ngenkos."
+  },
+  "videos": {
+    "title": "Vidéos",
+    "cards": {
+      "edition1": { "title": "Édition 1", "description": "Première activité" },
+      "edition2": { "title": "Édition 2", "description": "Deuxième activité" },
+      "school": { "title": "L'école", "description": "Pédagogie et initiatives" },
+      "collective": { "title": "Sur Territoria", "description": "Présentation du collectif" }
+    }
+  },
+  "school": {
+    "title": "L'école",
+    "description": "L'École des défenseurs du Ngenko développe une approche pédagogique axée sur la défense des territoires et le partage des savoirs."
+  },
+  "collective": {
+    "title": "Sur Territoria",
+    "description": "Présentation du collectif Sur Territoria et de son travail territorial."
+  },
+  "help": {
+    "title": "Comment aider",
+    "description": "Découvrez comment soutenir l'École des défenseurs du Ngenko et ses activités."
+  },
+  "editions": {
+    "edicion-1": {
+      "title": "Édition 1",
+      "description": "Première activité de l'École des défenseurs du Ngenko."
+    },
+    "edicion-2": {
+      "title": "Édition 2",
+      "description": "Deuxième activité de l'École des défenseurs du Ngenko."
+    }
   },
   "footer": "Ngenko",
   "notFound": {

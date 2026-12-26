@@ -4,9 +4,7 @@ import { navigation } from "@/data/navigation";
 import type { Locale } from "@/lib/locales";
 import type { Messages } from "@/lib/messages";
 
-type Props = { locale: Locale; messages: Messages };
-
-export default function Header({ locale, messages }: Props) {
+export default function Header({ locale, messages }: { locale: Locale; messages: Messages }) {
   return (
     <header className="border-b border-white-to-grey-3 bg-white-to-grey-1 text-black">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-8 gap-y-4 px-4 py-4">
@@ -17,7 +15,7 @@ export default function Header({ locale, messages }: Props) {
           <ul className="flex flex-wrap gap-4">
             {navigation.map((item) => (
               <li key={item.href}>
-                <Link className="underline underline-offset-4" href={`/${locale}${item.href === "/" ? "" : item.href}`}>
+                <Link className="no-underline" href={`/${locale}${item.href === "/" ? "" : item.href}`}>
                   {messages.navigation[item.label]}
                 </Link>
               </li>

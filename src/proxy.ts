@@ -1,9 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import {
-  isLocale,
-  localeCookie,
-  preferredLocale,
-} from "@/lib/locales";
+import { isLocale, localeCookie, preferredLocale } from "@/lib/locales";
 
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;

@@ -7,7 +7,6 @@ export default async function NotFound() {
   const requestedLocale = await lang();
   const locale = isLocale(requestedLocale) ? requestedLocale : defaultLocale;
   const { notFound } = await getMessages(locale);
-
   return (
     <>
       <h1 className="text-3xl font-bold">{notFound.title}</h1>

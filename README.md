@@ -4,16 +4,16 @@ Start the development server with `npm install` and `npm run dev`. Run
 `npm run lint`, `npm run build`, and `node --test tests/*.test.mjs` to verify
 changes.
 
-The site supports Spanish (`es`), English (`en`), and French (`fr`). Each
-language has its own URL, such as `/es` or `/en`. Unprefixed URLs redirect
-using the visitor's saved language selection, then their browser preferences,
-with Spanish as the fallback. The language switcher remembers a selection in
-a one-year cookie and keeps the current path, query, and fragment.
+Each page has a language-prefixed URL, such as `/es/videos`, `/en/escuela`,
+or `/fr/ediciones/edicion-1`. Unprefixed routes redirect to the saved language
+selection or the browser's preferred supported language, with Spanish as the
+fallback. The navigation language selector preserves the current path, query,
+and fragment, and remembers the selection for one year.
 
-Edit visible copy and metadata in `src/messages/*.json`. Shared navigation
-data lives in `src/data/navigation.ts`; reusable components are in
-`src/components/`. The locale-specific root layout supplies the shared header,
-main landmark, and footer to every page.
+Edit page copy, navigation labels, metadata, and error messages in
+`src/messages/es.json`, `src/messages/en.json`, and `src/messages/fr.json`.
+Shared navigation and edition slugs live in `src/data/`; reusable components
+are in `src/components/`.
 
 Styling uses Tailwind CSS. The permitted grayscale palette is defined in
 `src/app/globals.css`; use its `white-to-grey-*` utilities and black for text.
