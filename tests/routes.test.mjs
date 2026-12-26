@@ -93,6 +93,20 @@ test("localized video index links to all four destinations", async () => {
   assert.deepEqual(links, ["/fr/ediciones/edicion-1", "/fr/ediciones/edicion-2", "/fr/escuela", "/fr/surterritoria"]);
 });
 
+test("the header keeps the site title as the home link, not a navigation item", async () => {
+  for (const locale of ["es", "en", "fr"]) {
+    const response = await fetch(`${origin}/${locale}/videos`);
+    const html = await response.text();
+    const header = html.match(/<header\b[^>]*>([\s\S]*?)<\/header>/)?.[1];
+    const nav = header?.match(/<nav\b[^>]*>([\s\S]*?)<\/nav>/)?.[1];
+    assert.ok(header);
+    assert.ok(nav);
+    assert.ok(header.includes(`href="/${locale}"`));
+    const links = [...nav.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map((match) => match[1]);
+    assert.deepEqual(links, ["/videos", "/escuela", "/surterritoria", "/ayuda"].map((path) => `/${locale}${path}`));
+  }
+});
+
 test("unknown editions and paths return a localized real 404", async () => {
   for (const path of ["/fr/ediciones/edicion-3", "/fr/ediciones/toString", "/fr/no-existe"]) {
     const response = await fetch(`${origin}${path}`, { redirect: "manual" });

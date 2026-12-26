@@ -15,7 +15,7 @@ export default function Header({ locale, messages }: { locale: Locale; messages:
           <ul className="flex flex-wrap gap-4">
             {navigation.map((item) => (
               <li key={item.href}>
-                <Link className="no-underline" href={`/${locale}${item.href === "/" ? "" : item.href}`}>
+                <Link className="no-underline" href={`/${locale}${item.href}`}>
                   {messages.navigation[item.label]}
                 </Link>
               </li>
