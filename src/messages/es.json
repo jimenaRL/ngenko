@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "title": "Ngenko",
-    "description": "Bienvenidos a Ngenko."
+    "title": "Escuela Defensorxs del Ngenko",
+    "description": "Escuela Defensorxs del Ngenko."
   },
-  "siteName": "Ngenko",
+  "siteName": "Escuela Defensorxs del Ngenko",
   "skipLink": "Saltar al contenido principal",
   "navigation": {
     "label": "Navegación principal",
@@ -16,7 +16,7 @@
     }
   },
   "home": {
-    "title": "Bienvenidos a Ngenko",
+    "title": "Escuela Defensorxs del Ngenko",
     "description": "Este sitio está en construcción."
   },
   "footer": "Ngenko",
